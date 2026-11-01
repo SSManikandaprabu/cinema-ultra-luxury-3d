@@ -12,6 +12,7 @@ dist
 dist-ssr
 *.local
 *.tsbuildinfo
+public/video/*.mp4
 
 # Editor directories and files
 .vscode/*
