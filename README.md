@@ -209,8 +209,8 @@ d:/premium movie booking/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/your-username/premium-movie-booking.git
-cd premium-movie-booking
+git clone https://github.com/SSManikandaprabu/cinema-ultra-luxury-3d.git
+cd cinema-ultra-luxury-3d
 ```
 
 ### 2. Install Dependencies
