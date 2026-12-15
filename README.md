@@ -9,13 +9,13 @@
 </p>
 
 <p align="center">
-  <a href="https://react.dev/"><img src="https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React 19" /></a>
-  <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript_5.8-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /></a>
-  <a href="https://threejs.org/"><img src="https://img.shields.io/badge/Three.js-black?style=for-the-badge&logo=three.js&logoColor=white" alt="Three.js" /></a>
-  <a href="https://vitejs.dev/"><img src="https://img.shields.io/badge/Vite_6.4-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" /></a>
-  <a href="https://tailwindcss.com/"><img src="https://img.shields.io/badge/Tailwind_CSS_3.4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" /></a>
-  <a href="https://vercel.com/"><img src="https://img.shields.io/badge/Vercel_Ready-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" /></a>
-  <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-D4AF37?style=for-the-badge" alt="License MIT" /></a>
+  <a href="https://react.dev/"></a>
+  <a href="https://www.typescriptlang.org/"></a>
+  <a href="https://threejs.org/"></a>
+  <a href="https://vitejs.dev/"></a>
+  <a href="https://tailwindcss.com/"></a>
+  <a href="https://vercel.com/"></a>
+  <a href="https://opensource.org/licenses/MIT"></a>
 </p>
 
 ---
@@ -280,10 +280,10 @@ vercel
 
 <p align="center">
   <a href="https://github.com/SSManikandaprabu" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
+
   </a>
   <a href="https://www.linkedin.com/in/s-s-manikanda-prabu-40070b325/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />
+
   </a>
 </p>
 
